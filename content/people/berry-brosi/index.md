@@ -1,6 +1,7 @@
 ---
 title: "Berry Brosi"
 subtitle: "Principal Investigator"
+subtitle2: "Walt Halperin Endowed Professor of Biology"
 excerpt: "Principal Investigator"
 weight: 1
 author: "Berry Brosi"
